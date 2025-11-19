@@ -1,0 +1,12 @@
+{
+  "PasswordVault": {
+    "address": "0x794080d9d8E19c37bD5d49EFfe1a15EBEFC18e55",
+    "network": "sepolia",
+    "chainId": 11155111,
+    "txHash": "0xb09cdf8d0ec9166f6c956e2303899d33cf2e6ae38241dfd0a8da009f94797a82",
+    "deployer": "0xF616b68a1243007721EAe191e22E00ffBca0560c",
+    "gasUsed": 982703,
+    "deployedAt": "2025-11-18"
+  }
+}
+
